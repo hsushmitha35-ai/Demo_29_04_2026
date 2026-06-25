@@ -4,3 +4,5 @@ Code line 3 for version 2
 Code line 4 for version 2
 Code line 5 for version 3
 Code line 6 for version 3
+Code line 7 for version 3 in branch
+Code line 8 for version 3 in branch
